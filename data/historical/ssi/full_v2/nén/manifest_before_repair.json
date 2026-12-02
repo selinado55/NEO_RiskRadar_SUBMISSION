@@ -1,0 +1,215 @@
+[
+  {
+    "symbol": "ACB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "BID",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "BSR",
+    "status": "OK",
+    "rows": 712,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "CTG",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "FPT",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "GAS",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "GVR",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "HDB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "HPG",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "LPB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "MBB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "MCH",
+    "status": "OK",
+    "rows": 715,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "MSN",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "MWG",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "SAB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "SHB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "SSB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "SSI",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "STB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "TCB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "TCX",
+    "status": "FAIL",
+    "error": "SSI response did not report success"
+  },
+  {
+    "symbol": "VCB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "VHM",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "VIB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "VIC",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "VJC",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "VNM",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "VPB",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "VPL",
+    "status": "FAIL",
+    "error": "SSI response did not report success"
+  },
+  {
+    "symbol": "VRE",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  },
+  {
+    "symbol": "VNINDEX",
+    "status": "OK",
+    "rows": 720,
+    "first": "2024-01-02",
+    "last": "2026-11-25"
+  }
+]

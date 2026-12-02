@@ -1,0 +1,20 @@
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*credentials*.json
+*token*.json
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# Local backups and database sidecars (uncompressed DB is auto-extracted from riskradar.db.gz)
+*_backup*.py
+*_backup*.db
+*_backup*.toml
+*.db-wal
+*.db-shm
+data/riskradar.db
